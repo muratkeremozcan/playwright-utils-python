@@ -10,6 +10,32 @@ playwright-utils-burn-in --base origin/main --shard 1/2
 make burn-in BASE=origin/main REPEAT=3
 ```
 
+## In a uv project
+
+Add the [pytest extra](./installation.md#with-uv) to your development
+dependencies. Run burn-in with the project's installed test dependencies.
+
+```sh
+uv run playwright-utils-burn-in --base origin/main --repeat 5
+```
+
+## With uvx
+
+Run the published CLI in an isolated environment. Use `--from` to name the
+distribution, and include the `pytest` extra for collection and execution.
+
+```sh
+uvx --from 'playwright-utils-python[pytest]' playwright-utils-burn-in --help
+uvx --from 'playwright-utils-python[pytest]' playwright-utils-burn-in --base main --list
+```
+
+Run the second command from a Git checkout where `main` exists. Listing
+affected tests imports them during pytest collection. This example works when
+the tests' imports are available in the isolated environment. Use `uv run`
+for tests that need the project's installed dependencies.
+
+## Selection and reports
+
 The analyzer includes commits since the branch diverged, staged and unstaged
 changes, and untracked files outside Git's ignore rules. It follows Python
 imports through source and test roots, links conftests to dependent tests, and

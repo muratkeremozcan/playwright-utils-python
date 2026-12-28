@@ -3,26 +3,54 @@ layout: home
 title: Playwright Utils Python
 hero:
   name: Playwright Utils Python
-  text: API test utilities for Playwright
-  tagline: Typed requests, contract assertions, reusable auth, and pytest fixtures.
+  text: API test utilities for Playwright Python and pytest
+  tagline: Make typed requests and validate responses in Python. API tests run without a browser download.
+  image:
+    src: /logo.svg
+    alt: Playwright Utils Python
   actions:
     - theme: brand
-      text: Installation
+      text: Get Started
       link: /installation
     - theme: alt
-      text: API request
-      link: /api-request
+      text: View on GitHub
+      link: https://github.com/muratkeremozcan/playwright-utils-python
 features:
-  - title: Requests and contracts
-    details: Retry transient errors, decode typed responses, and check them against JSON Schema or OpenAPI.
+  - icon: 🔌
+    title: API Request
+    details: Send typed requests with operation descriptors, nested query parameters, and automatic retries.
+    link: /api-request
+  - icon: ✅
+    title: Schema Validation
+    details: Validate JSON Schema, Swagger 2.0, and OpenAPI 3.x responses with strict lookup and value assertions.
     link: /schema-validation
-  - title: Async outcomes
-    details: Poll a service or wait for a typed webhook from WireMock, MockServer, or Mockoon.
+  - icon: 🔐
+    title: Auth Session
+    details: Cache and renew tokens per user and environment across pytest workers.
+    link: /auth-session
+  - icon: 🔄
+    title: Recurse (Polling)
+    details: Poll a command until its result satisfies a condition or passes an assertion.
+    link: /recurse
+  - icon: 📝
+    title: Logging
+    details: Write leveled messages, timed steps, and per-test log files.
+    link: /log
+  - icon: 🪝
+    title: Webhook Testing
+    details: Wait for typed payloads from WireMock, MockServer, Mockoon, or your own journal provider.
     link: /webhook
-  - title: Test infrastructure
-    details: Reuse auth state across workers, capture test logs, read downloaded files, and burn in affected tests.
+  - icon: 📁
+    title: File Utils
+    details: Read CSV, Excel, PDF, and ZIP exports from files or response bytes.
+    link: /file-utils
+  - icon: 🔥
+    title: Burn-in Testing
+    details: Select pytest modules affected by Git changes and repeat them locally or in CI.
     link: /burn-in
 ---
+
+## Chained schema validation
 
 ```python
 from playwright_utils.api import api_request_context

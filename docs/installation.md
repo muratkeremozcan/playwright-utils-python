@@ -3,20 +3,41 @@
 The library needs Python 3.11 or newer. API requests start a Playwright driver
 without launching a browser or downloading browser binaries.
 
-## From PyPI
+## With uv
+
+Add the library as a development dependency in an existing uv project.
+
+```sh
+uv add --dev 'playwright-utils-python[pytest]'
+uv run pytest
+```
+
+Include schema validation and every file reader if your tests use them.
+
+```sh
+uv add --dev 'playwright-utils-python[schema,files,pytest]'
+```
+
+Use `uv add playwright-utils-python` when your application imports it at runtime.
+For a one-off CLI invocation, see [burn-in with uvx](./burn-in.md#with-uvx).
+
+## With pip
 
 ```sh
 pip install playwright-utils-python
-pip install 'playwright-utils-python[schema,files,pytest]'
 ```
+
+To include all optional features, install `playwright-utils-python[schema,files,pytest]`.
 
 ## From a checkout
 
 ```sh
 uv build
-pip install dist/playwright_utils_python-0.1.0-py3-none-any.whl
-pip install 'dist/playwright_utils_python-0.1.0-py3-none-any.whl[schema,files,pytest]'
 ```
+
+Install the generated wheel in an existing virtual environment with
+`uv pip install dist/playwright_utils_python-0.1.0-py3-none-any.whl` or the
+equivalent `pip install` command. Use the wheel filename for the version you built.
 
 The project uses `playwright-utils-python` as the distribution name and
 `playwright_utils` as the import name. The [release guide](./releasing.md)
