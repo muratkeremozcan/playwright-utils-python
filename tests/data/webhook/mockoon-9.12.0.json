@@ -1,0 +1,212 @@
+[
+  {
+    "request": {
+      "method": "get",
+      "urlPath": "/mockoon-admin/logs",
+      "route": null,
+      "params": [
+        {
+          "name": "splat",
+          "value": "/logs"
+        }
+      ],
+      "query": "",
+      "queryParams": {},
+      "body": "",
+      "headers": [
+        {
+          "key": "accept",
+          "value": "*/*"
+        },
+        {
+          "key": "host",
+          "value": "127.0.0.1:52064"
+        },
+        {
+          "key": "user-agent",
+          "value": "curl/8.7.1"
+        }
+      ]
+    },
+    "response": {
+      "statusCode": 401,
+      "statusMessage": "Unauthorized",
+      "headers": [
+        {
+          "key": "content-length",
+          "value": "26"
+        },
+        {
+          "key": "content-type",
+          "value": "application/json; charset=utf-8"
+        }
+      ]
+    },
+    "proxied": false,
+    "timestampMs": 1798452423019,
+    "uuid": "35f03e41-812a-45a3-aa6a-d48775b8b2a0"
+  },
+  {
+    "request": {
+      "method": "post",
+      "urlPath": "/webhooks",
+      "route": "/webhooks",
+      "params": [],
+      "query": "",
+      "queryParams": {},
+      "body": "{\"event\":\"movie.created\",\"data\":{\"id\":7,\"name\":\"Dune\"}}",
+      "headers": [
+        {
+          "key": "accept",
+          "value": "*/*"
+        },
+        {
+          "key": "content-length",
+          "value": "55"
+        },
+        {
+          "key": "content-type",
+          "value": "application/json"
+        },
+        {
+          "key": "host",
+          "value": "127.0.0.1:52064"
+        },
+        {
+          "key": "user-agent",
+          "value": "curl/8.7.1"
+        },
+        {
+          "key": "x-tag",
+          "value": "a, b"
+        }
+      ]
+    },
+    "response": {
+      "statusCode": 201,
+      "statusMessage": "Created",
+      "headers": [
+        {
+          "key": "content-length",
+          "value": "13"
+        },
+        {
+          "key": "content-type",
+          "value": "text/html; charset=utf-8"
+        }
+      ],
+      "body": "{\"stub\":true}"
+    },
+    "routeResponseUUID": "5c397846-e9f1-4e1c-8ad6-0f2554c35109",
+    "routeUUID": "dfa52ddf-7bec-4342-aff2-541afc0c7819",
+    "proxied": false,
+    "timestampMs": 1798452423037,
+    "uuid": "d9f76ec1-94d2-43ab-a126-c7226c943ee1"
+  },
+  {
+    "request": {
+      "method": "post",
+      "urlPath": "/webhooks",
+      "route": "/webhooks",
+      "params": [],
+      "query": "",
+      "queryParams": {},
+      "body": "not json",
+      "headers": [
+        {
+          "key": "accept",
+          "value": "*/*"
+        },
+        {
+          "key": "content-length",
+          "value": "8"
+        },
+        {
+          "key": "content-type",
+          "value": "application/json"
+        },
+        {
+          "key": "host",
+          "value": "127.0.0.1:52064"
+        },
+        {
+          "key": "user-agent",
+          "value": "curl/8.7.1"
+        }
+      ]
+    },
+    "response": {
+      "statusCode": 201,
+      "statusMessage": "Created",
+      "headers": [
+        {
+          "key": "content-length",
+          "value": "13"
+        },
+        {
+          "key": "content-type",
+          "value": "text/html; charset=utf-8"
+        }
+      ],
+      "body": "{\"stub\":true}"
+    },
+    "routeResponseUUID": "5c397846-e9f1-4e1c-8ad6-0f2554c35109",
+    "routeUUID": "dfa52ddf-7bec-4342-aff2-541afc0c7819",
+    "proxied": false,
+    "timestampMs": 1798452423057,
+    "uuid": "75b5c0b6-ace6-4813-bec1-f7bc7893d35c"
+  },
+  {
+    "request": {
+      "method": "get",
+      "urlPath": "/health",
+      "route": null,
+      "params": [],
+      "query": "b=1&a=x%20y",
+      "queryParams": {
+        "b": "1",
+        "a": "x y"
+      },
+      "body": "",
+      "headers": [
+        {
+          "key": "accept",
+          "value": "*/*"
+        },
+        {
+          "key": "host",
+          "value": "127.0.0.1:52064"
+        },
+        {
+          "key": "user-agent",
+          "value": "curl/8.7.1"
+        }
+      ]
+    },
+    "response": {
+      "statusCode": 404,
+      "statusMessage": "Not Found",
+      "headers": [
+        {
+          "key": "content-length",
+          "value": "145"
+        },
+        {
+          "key": "content-security-policy",
+          "value": "default-src 'none'"
+        },
+        {
+          "key": "content-type",
+          "value": "text/html; charset=utf-8"
+        },
+        {
+          "key": "x-content-type-options",
+          "value": "nosniff"
+        }
+      ]
+    },
+    "proxied": false,
+    "timestampMs": 1798452423077,
+    "uuid": "69b694f5-438e-499d-add7-78c127547590"
+  }
+]

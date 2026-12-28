@@ -1,0 +1,49 @@
+{
+  "uuid": "e",
+  "lastMigration": 33,
+  "name": "webhooks",
+  "port": 3000,
+  "hostname": "",
+  "routes": [
+    {
+      "uuid": "r",
+      "type": "http",
+      "method": "post",
+      "endpoint": "webhooks",
+      "responses": [
+        {
+          "uuid": "s",
+          "statusCode": 201,
+          "body": "",
+          "headers": [],
+          "default": true
+        }
+      ]
+    },
+    {
+      "uuid": "h",
+      "type": "http",
+      "method": "get",
+      "endpoint": "health",
+      "responses": [
+        {
+          "uuid": "hs",
+          "statusCode": 204,
+          "body": "",
+          "headers": [],
+          "default": true
+        }
+      ]
+    }
+  ],
+  "rootChildren": [
+    {
+      "type": "route",
+      "uuid": "r"
+    },
+    {
+      "type": "route",
+      "uuid": "h"
+    }
+  ]
+}

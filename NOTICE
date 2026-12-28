@@ -1,0 +1,8 @@
+playwright-utils-python
+Copyright 2026 Murat Ozcan
+
+Python port of playwright-utils-java
+(https://github.com/muratkeremozcan/playwright-utils-java),
+Copyright 2026 Murat Ozcan, and playwright-utils
+(https://github.com/seontechnologies/playwright-utils),
+Copyright 2025 SEON Technologies Kft., licensed under the Apache License 2.0.

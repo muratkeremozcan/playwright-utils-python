@@ -1,0 +1,148 @@
+[
+  {
+    "logLevel" : "INFO",
+    "epochTime" : 1798452422830,
+    "timestamp" : "2026-12-28 10:07:02.830",
+    "type" : "RECEIVED_REQUEST",
+    "correlationId" : "a3245142-b977-4dac-ac52-66b015c0be04",
+    "port" : 1080,
+    "httpRequest" : {
+      "method" : "POST",
+      "path" : "/webhooks",
+      "headers" : {
+        "X-Tag" : [
+          "a",
+          "b"
+        ],
+        "User-Agent" : [
+          "curl/8.7.1"
+        ],
+        "Host" : [
+          "127.0.0.1:54185"
+        ],
+        "Content-Type" : [
+          "application/json"
+        ],
+        "Content-Length" : [
+          "55"
+        ],
+        "Accept" : [
+          "*/*"
+        ]
+      },
+      "keepAlive" : true,
+      "secure" : false,
+      "protocol" : "HTTP_1_1",
+      "localAddress" : "172.17.0.2:1080",
+      "remoteAddress" : "172.17.0.1:62856",
+      "body" : {
+        "event" : "movie.created",
+        "data" : {
+          "id" : 7,
+          "name" : "Dune"
+        }
+      }
+    },
+    "messageFormat" : "received request:{}",
+    "message" : [
+      "received request:",
+      "",
+      "   POST /webhooks"
+    ],
+    "arguments" : [
+      "POST /webhooks"
+    ]
+  },
+  {
+    "logLevel" : "INFO",
+    "epochTime" : 1798452422842,
+    "timestamp" : "2026-12-28 10:07:02.842",
+    "type" : "RECEIVED_REQUEST",
+    "correlationId" : "2904c08b-90b1-4a23-bfa4-00e990b6ea61",
+    "port" : 1080,
+    "httpRequest" : {
+      "method" : "POST",
+      "path" : "/webhooks",
+      "headers" : {
+        "User-Agent" : [
+          "curl/8.7.1"
+        ],
+        "Host" : [
+          "127.0.0.1:54185"
+        ],
+        "Content-Type" : [
+          "application/json"
+        ],
+        "Content-Length" : [
+          "8"
+        ],
+        "Accept" : [
+          "*/*"
+        ]
+      },
+      "keepAlive" : true,
+      "secure" : false,
+      "protocol" : "HTTP_1_1",
+      "localAddress" : "172.17.0.2:1080",
+      "remoteAddress" : "172.17.0.1:62866",
+      "body" : "not json"
+    },
+    "messageFormat" : "received request:{}",
+    "message" : [
+      "received request:",
+      "",
+      "   POST /webhooks"
+    ],
+    "arguments" : [
+      "POST /webhooks"
+    ]
+  },
+  {
+    "logLevel" : "INFO",
+    "epochTime" : 1798452422853,
+    "timestamp" : "2026-12-28 10:07:02.853",
+    "type" : "RECEIVED_REQUEST",
+    "correlationId" : "efa62e59-05fb-4ff4-81e6-16d8a9bc4ff5",
+    "port" : 1080,
+    "httpRequest" : {
+      "method" : "GET",
+      "path" : "/health",
+      "queryStringParameters" : {
+        "b" : [
+          "1"
+        ],
+        "a" : [
+          "x y"
+        ]
+      },
+      "headers" : {
+        "content-length" : [
+          "0"
+        ],
+        "User-Agent" : [
+          "curl/8.7.1"
+        ],
+        "Host" : [
+          "127.0.0.1:54185"
+        ],
+        "Accept" : [
+          "*/*"
+        ]
+      },
+      "keepAlive" : true,
+      "secure" : false,
+      "protocol" : "HTTP_1_1",
+      "localAddress" : "172.17.0.2:1080",
+      "remoteAddress" : "172.17.0.1:62876"
+    },
+    "messageFormat" : "received request:{}",
+    "message" : [
+      "received request:",
+      "",
+      "   GET /health"
+    ],
+    "arguments" : [
+      "GET /health"
+    ]
+  }
+]

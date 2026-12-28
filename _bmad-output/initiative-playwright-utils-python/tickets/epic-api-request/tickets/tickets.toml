@@ -1,0 +1,27 @@
+[[entry]]
+id = 1
+type = "story"
+title = "Tests send typed requests with automatic retry"
+description = "Tests send typed requests with automatic retry."
+verify = "`tests/test_api.py` sends requests through Playwright to a loopback stub returning 503, 503 and 200, and checks a typed body."
+covers = ["E03-REQ-01", "E03-REQ-02", "E03-REQ-03", "E03-REQ-04", "E03-REQ-05", "E03-REQ-06", "E03-REQ-07", "E03-REQ-08", "E03-REQ-09", "E03-REQ-10", "E03-REQ-11", "E03-REQ-12", "E03-REQ-13"]
+invariants = ["INV-1", "INV-2", "INV-3", "INV-4", "INV-5", "INV-6"]
+context = ["_bmad-output/initiative-playwright-utils-python/contracts.md"]
+after = ["1.1"]
+hitl = false
+risk = "medium"
+refine = true
+
+[[entry]]
+id = 2
+type = "story"
+title = "Generated operations drive typed requests"
+description = "Generated operations drive typed requests."
+verify = "`tests/test_api.py` verifies nested query encoding, overrides, typed results, and mypy errors for incompatible operation inputs."
+covers = ["E03-REQ-14", "E03-REQ-15", "E03-REQ-16", "E03-REQ-17", "E03-REQ-18", "E03-REQ-19"]
+invariants = ["INV-1", "INV-2", "INV-3", "INV-4", "INV-5", "INV-6"]
+context = ["_bmad-output/initiative-playwright-utils-python/contracts.md"]
+after = [1]
+hitl = false
+risk = "low"
+refine = true

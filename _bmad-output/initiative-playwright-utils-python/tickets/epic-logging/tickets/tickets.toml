@@ -1,0 +1,13 @@
+[[entry]]
+id = 1
+type = "story"
+title = "Tests log leveled messages, steps and files"
+description = "Tests log leveled messages, steps and files."
+verify = "`tests/test_recurse_log.py` checks nested steps, filters, overrides, and per-invocation pytest logs."
+covers = ["E02-REQ-01", "E02-REQ-02", "E02-REQ-03", "E02-REQ-04", "E02-REQ-05", "E02-REQ-06", "E02-REQ-07", "E02-REQ-08", "E02-REQ-09", "E02-REQ-10", "E02-REQ-11"]
+invariants = ["INV-1", "INV-2", "INV-3", "INV-4", "INV-5", "INV-6"]
+context = ["_bmad-output/initiative-playwright-utils-python/contracts.md"]
+after = ["1.1"]
+hitl = false
+risk = "low"
+refine = true

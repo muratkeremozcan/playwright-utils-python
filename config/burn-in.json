@@ -1,0 +1,10 @@
+{
+  "source_roots": ["src"],
+  "test_roots": ["tests"],
+  "resource_roots": ["src", "tests"],
+  "skip_patterns": ["**/*.md", "docs/**", "config/**"],
+  "test_patterns": ["**/test_*.py", "**/*_test.py"],
+  "pytest_args": ["-m", "not docker"],
+  "percentage": 100,
+  "repeat": 3
+}

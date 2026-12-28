@@ -1,0 +1,53 @@
+[[epic]]
+id = 1
+slug = "epic-project-foundation"
+title = "The repo builds and checks the Python library"
+covers = ["CAP-1"]
+
+[[epic]]
+id = 2
+slug = "epic-logging"
+title = "Tests explain themselves through log"
+covers = ["CAP-2"]
+
+[[epic]]
+id = 3
+slug = "epic-api-request"
+title = "Tests call APIs in one typed line"
+covers = ["CAP-3"]
+
+[[epic]]
+id = 4
+slug = "epic-schema-validation"
+title = "Tests validate responses against schemas"
+covers = ["CAP-4"]
+
+[[epic]]
+id = 5
+slug = "epic-async-outcomes"
+title = "Tests wait for events and webhooks"
+covers = ["CAP-5"]
+
+[[epic]]
+id = 6
+slug = "epic-auth-session"
+title = "Tests reuse logins safely"
+covers = ["CAP-6"]
+
+[[epic]]
+id = 7
+slug = "epic-file-readers"
+title = "Tests assert on downloaded files"
+covers = ["CAP-7"]
+
+[[epic]]
+id = 8
+slug = "epic-burn-in"
+title = "Changed tests are burned in before merge"
+covers = ["CAP-8"]
+
+[[epic]]
+id = 11
+slug = "epic-release"
+title = "Other projects can depend on the library"
+covers = ["CAP-11"]

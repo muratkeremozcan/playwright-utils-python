@@ -1,0 +1,19 @@
+{
+  "type": "object",
+  "required": ["status", "data"],
+  "properties": {
+    "status": { "type": "integer" },
+    "data": {
+      "type": "object",
+      "required": ["id", "name", "year"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "integer" },
+        "name": { "type": "string", "minLength": 1 },
+        "year": { "type": "integer", "minimum": 1900 },
+        "rating": { "type": ["number", "null"] },
+        "tags": { "type": "array", "items": { "type": "string" } }
+      }
+    }
+  }
+}

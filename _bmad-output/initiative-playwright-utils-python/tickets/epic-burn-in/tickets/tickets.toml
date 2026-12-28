@@ -1,0 +1,27 @@
+[[entry]]
+id = 1
+type = "story"
+title = "A change maps to the tests it affects"
+description = "A change maps to the tests it affects."
+verify = "`tests/test_burnin.py` checks that one changed dependency selects exactly its two dependent tests in a five-test repository."
+covers = ["E08-REQ-01", "E08-REQ-02", "E08-REQ-03", "E08-REQ-04", "E08-REQ-05", "E08-REQ-06", "E08-REQ-07"]
+invariants = ["INV-1", "INV-2", "INV-3", "INV-4", "INV-5", "INV-6"]
+context = ["_bmad-output/initiative-playwright-utils-python/contracts.md"]
+after = ["1.1"]
+hitl = false
+risk = "medium"
+refine = true
+
+[[entry]]
+id = 2
+type = "story"
+title = "Affected tests repeat locally and in CI"
+description = "Affected tests repeat locally and in CI."
+verify = "`tests/test_burnin.py` checks that the third run still happens after the second fails, outputs history, and creates disjoint shards."
+covers = ["E08-REQ-08", "E08-REQ-09", "E08-REQ-10", "E08-REQ-11", "E08-REQ-12", "E08-REQ-13", "E08-REQ-14"]
+invariants = ["INV-1", "INV-2", "INV-3", "INV-4", "INV-5", "INV-6"]
+context = ["_bmad-output/initiative-playwright-utils-python/contracts.md"]
+after = [1]
+hitl = false
+risk = "medium"
+refine = true

@@ -1,0 +1,162 @@
+[
+  {
+    "request": {
+      "method": "post",
+      "urlPath": "/webhooks",
+      "route": "/webhooks",
+      "params": [],
+      "query": "",
+      "queryParams": {},
+      "body": "{\"event\":\"movie.created\",\"data\":{\"id\":7,\"name\":\"Dune\"}}",
+      "headers": [
+        {
+          "key": "accept",
+          "value": "*/*"
+        },
+        {
+          "key": "content-length",
+          "value": "55"
+        },
+        {
+          "key": "content-type",
+          "value": "application/json"
+        },
+        {
+          "key": "host",
+          "value": "127.0.0.1:52062"
+        },
+        {
+          "key": "user-agent",
+          "value": "curl/8.7.1"
+        },
+        {
+          "key": "x-tag",
+          "value": "a, b"
+        }
+      ]
+    },
+    "response": {
+      "statusCode": 201,
+      "statusMessage": "Created",
+      "headers": [
+        {
+          "key": "content-length",
+          "value": "13"
+        },
+        {
+          "key": "content-type",
+          "value": "text/html; charset=utf-8"
+        }
+      ],
+      "body": "{\"stub\":true}"
+    },
+    "routeResponseUUID": "306837bb-3ba2-41ca-b590-6a87cdb9d3d8",
+    "routeUUID": "9a26f8cb-1593-4cbc-9878-d6823f54ee96",
+    "proxied": false,
+    "timestampMs": 1798452423215
+  },
+  {
+    "request": {
+      "method": "post",
+      "urlPath": "/webhooks",
+      "route": "/webhooks",
+      "params": [],
+      "query": "",
+      "queryParams": {},
+      "body": "not json",
+      "headers": [
+        {
+          "key": "accept",
+          "value": "*/*"
+        },
+        {
+          "key": "content-length",
+          "value": "8"
+        },
+        {
+          "key": "content-type",
+          "value": "application/json"
+        },
+        {
+          "key": "host",
+          "value": "127.0.0.1:52062"
+        },
+        {
+          "key": "user-agent",
+          "value": "curl/8.7.1"
+        }
+      ]
+    },
+    "response": {
+      "statusCode": 201,
+      "statusMessage": "Created",
+      "headers": [
+        {
+          "key": "content-length",
+          "value": "13"
+        },
+        {
+          "key": "content-type",
+          "value": "text/html; charset=utf-8"
+        }
+      ],
+      "body": "{\"stub\":true}"
+    },
+    "routeResponseUUID": "306837bb-3ba2-41ca-b590-6a87cdb9d3d8",
+    "routeUUID": "9a26f8cb-1593-4cbc-9878-d6823f54ee96",
+    "proxied": false,
+    "timestampMs": 1798452423229
+  },
+  {
+    "request": {
+      "method": "get",
+      "urlPath": "/health",
+      "route": null,
+      "params": [],
+      "query": "b=1&a=x y",
+      "queryParams": {
+        "b": "1",
+        "a": "x y"
+      },
+      "body": "",
+      "headers": [
+        {
+          "key": "accept",
+          "value": "*/*"
+        },
+        {
+          "key": "host",
+          "value": "127.0.0.1:52062"
+        },
+        {
+          "key": "user-agent",
+          "value": "curl/8.7.1"
+        }
+      ]
+    },
+    "response": {
+      "statusCode": 404,
+      "statusMessage": "Not Found",
+      "headers": [
+        {
+          "key": "content-length",
+          "value": "145"
+        },
+        {
+          "key": "content-security-policy",
+          "value": "default-src 'none'"
+        },
+        {
+          "key": "content-type",
+          "value": "text/html; charset=utf-8"
+        },
+        {
+          "key": "x-content-type-options",
+          "value": "nosniff"
+        }
+      ]
+    },
+    "proxied": false,
+    "timestampMs": 1798452423242
+  }
+]

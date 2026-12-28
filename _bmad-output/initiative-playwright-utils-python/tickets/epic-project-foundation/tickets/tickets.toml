@@ -1,0 +1,41 @@
+[[entry]]
+id = 1
+type = "story"
+title = "One command builds and checks every module"
+description = "Tests and quality checks run from a clean Python checkout."
+verify = "`make check` verifies formatting, lint, typing, library tests, distributions, consumer and docs."
+covers = ["E01-REQ-01", "E01-REQ-02", "E01-REQ-04", "E01-REQ-05", "E01-REQ-06", "E01-REQ-07", "E01-REQ-08", "E01-REQ-09", "E01-REQ-10", "E01-REQ-11", "E01-REQ-12", "E01-REQ-13"]
+invariants = ["INV-1", "INV-2", "INV-3", "INV-4", "INV-5", "INV-6"]
+context = ["_bmad-output/initiative-playwright-utils-python/contracts.md"]
+after = []
+hitl = false
+risk = "high"
+refine = true
+
+[[entry]]
+id = 2
+type = "story"
+title = "Pull requests and agents follow the same gates"
+description = "Pull requests and agents follow the same checks."
+verify = "`.github/workflows/pr.yml` runs the quality jobs, scans all PR commits for secrets and keeps failed reports. `actionlint` passes locally. A hosted pull request verifies red and green results."
+covers = ["E01-REQ-15", "E01-REQ-18", "E01-REQ-19", "E01-REQ-20", "E01-REQ-21"]
+invariants = ["INV-1", "INV-2", "INV-3", "INV-4", "INV-5", "INV-6"]
+context = ["_bmad-output/initiative-playwright-utils-python/contracts.md"]
+after = [1]
+hitl = false
+risk = "low"
+refine = true
+
+[[entry]]
+id = 3
+type = "story"
+title = "A single PR gate reports the required verdict"
+description = "A pinned PR Gate watches checks for the pull request head and reports the required gate status."
+verify = "Run actionlint locally. Verify the gate on GitHub and require the gate status in default-branch rules."
+covers = ["E01-REQ-22", "E01-REQ-23"]
+invariants = ["INV-1", "INV-2", "INV-3", "INV-4", "INV-5", "INV-6"]
+context = ["_bmad-output/initiative-playwright-utils-python/contracts.md"]
+after = [2]
+hitl = false
+risk = "medium"
+refine = true
