@@ -5,8 +5,7 @@
 1. Push the repository to its GitHub remote. Set GitHub Pages to use **GitHub Actions**.
 2. Add the pending publisher for `playwright-utils-python` on PyPI. Use the
    GitHub owner and repository, workflow `release.yml`, and environment `pypi`.
-   Configure tag deployment rules and reviewers for the GitHub environment as
-   required by the maintainer.
+   The `pypi` environment accepts release tags matching `v*`.
 3. After the first pull request reports the `gate` status, require it on the
    default branch. The gate aggregates the pull-request workflows, including
    the quality checks, distribution consumer, docs, and burn-in.

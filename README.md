@@ -6,7 +6,13 @@ API test utilities for Playwright Python and pytest. This port follows the
 
 ## Install
 
-Build and install from this checkout while the first PyPI release is pending.
+Install the package from PyPI.
+
+```sh
+pip install playwright-utils-python
+```
+
+To test a build from this checkout, install the generated wheel.
 
 ```sh
 uv build

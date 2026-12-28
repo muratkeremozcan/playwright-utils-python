@@ -3,6 +3,13 @@
 The library needs Python 3.11 or newer. API requests start a Playwright driver
 without launching a browser or downloading browser binaries.
 
+## From PyPI
+
+```sh
+pip install playwright-utils-python
+pip install 'playwright-utils-python[schema,files,pytest]'
+```
+
 ## From a checkout
 
 ```sh
