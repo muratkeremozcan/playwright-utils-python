@@ -33,7 +33,7 @@ playwright-utils-burn-in = "playwright_utils.burnin:main"
 playwright_utils = "playwright_utils.pytest_plugin"
 
 [dependency-groups]
-dev = ["pytest>=8.3,<10", "pytest-xdist>=3.8,<4", "ruff>=0.14,<1", "mypy>=1.18,<2", "twine>=7,<8", "types-jsonschema", "types-PyYAML", "types-openpyxl"]
+dev = ["pytest>=8.3,<10", "pytest-xdist>=3.8,<4", "ruff>=0.14,<1", "mypy>=1.18,<3", "twine>=7,<8", "types-jsonschema", "types-PyYAML", "types-openpyxl"]
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/playwright_utils"]
