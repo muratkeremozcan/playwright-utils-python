@@ -19,7 +19,7 @@ dependencies = [
 
 [project.optional-dependencies]
 schema = ["jsonschema>=4.25,<5", "referencing>=0.36,<1", "PyYAML>=6.0.2,<7"]
-files = ["openpyxl>=3.1.5,<4", "pypdf>=6,<7", "defusedxml>=0.7.1,<1"]
+files = ["openpyxl>=3.1.5,<4", "pypdf>=6,<8", "defusedxml>=0.7.1,<1"]
 pytest = ["pytest>=8.3,<10"]
 
 [project.urls]
