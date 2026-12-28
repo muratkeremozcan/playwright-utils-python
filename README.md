@@ -4,6 +4,27 @@ API test utilities for Playwright Python and pytest. This port follows the
 [Java library](https://github.com/muratkeremozcan/playwright-utils-java) and the
 [original TypeScript project](https://github.com/seontechnologies/playwright-utils).
 
+## Why use Playwright?
+
+Keep pytest as your test runner.
+Use Playwright for browser and API tests, with Playwright Utils for API checks and shared setup through pytest fixtures.
+
+- Reproduce a browser failure against a running app with Playwright MCP or Playwright CLI.
+  An agent can follow the steps and inspect the page, console and requests. [Playwright MCP](https://github.com/microsoft/playwright-mcp) · [Playwright CLI](https://github.com/microsoft/playwright-cli)
+- Save screenshots and traces from failed browser tests in CI.
+  Step through the recorded actions in Trace Viewer and inspect the captured page states and network calls. [Trace Viewer](https://playwright.dev/python/docs/trace-viewer) · [CI setup](https://playwright.dev/python/docs/ci)
+- Create test data through the API, exercise the browser, then check what the server saved.
+  Use the browser context’s request client when both sides need the same cookies.
+  API-only tests can use a standalone request context without downloading a browser. [API testing](https://playwright.dev/python/docs/api-testing)
+- Give each browser test its own context and let Playwright wait for elements to be ready.
+  Run critical flows on Chromium, Firefox and WebKit. [Auto-waiting](https://playwright.dev/python/docs/actionability) · [Browsers](https://playwright.dev/python/docs/browsers)
+- See which response field broke the contract with strict OpenAPI validation.
+  Follow the request in per-test logs.
+  Poll for a state change or wait for a matching webhook.
+  With Playwright 1.60 or later, you can enable HTTP tracing on a standalone request context. [Schema validation](docs/schema-validation.md) · [Logging](docs/log.md) · [API tracing](https://playwright.dev/python/docs/api/class-apirequestcontext#api-request-context-tracing)
+- Run burn-in alongside your regular suite in CI.
+  It repeats tests affected by a Git change and fails the check if any repetition fails. [Burn-in](docs/burn-in.md)
+
 ## Install
 
 Add the library to an existing uv project and run pytest.
