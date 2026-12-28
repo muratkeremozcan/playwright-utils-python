@@ -6,18 +6,27 @@ API test utilities for Playwright Python and pytest. This port follows the
 
 ## Install
 
-Install the package from PyPI.
+Add the library to an existing uv project and run pytest.
+
+```sh
+uv add --dev 'playwright-utils-python[pytest]'
+uv run pytest
+```
+
+Install the core library with pip.
 
 ```sh
 pip install playwright-utils-python
 ```
 
-To test a build from this checkout, install the generated wheel.
+Try the burn-in command with uvx.
 
 ```sh
-uv build
-pip install dist/playwright_utils_python-0.1.0-py3-none-any.whl
+uvx --from 'playwright-utils-python[pytest]' playwright-utils-burn-in --help
 ```
+
+See the [installation guide](docs/installation.md) for extras and local wheel
+installs, and the [burn-in guide](docs/burn-in.md) for running affected tests.
 
 Requires Python 3.11 or newer. API requests use Playwright's request context and
 need no browser binaries. Install the `schema`, `files` and `pytest` extras
