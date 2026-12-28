@@ -8,9 +8,11 @@ from playwright_utils.burnin import BurnInAnalyzer, BurnInOptions
 
 
 def git(root, *args):
+    env = {key: value for key, value in os.environ.items() if not key.startswith("GIT_")}
     return subprocess.run(
         ["git", "-c", "core.hooksPath=/dev/null", *args],
         cwd=root,
+        env=env,
         check=True,
         capture_output=True,
     )
